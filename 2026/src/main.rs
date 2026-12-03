@@ -2,6 +2,7 @@ use anyhow::{Ok, Result};
 use std::env::args;
 
 mod day1;
+mod day2;
 
 fn main() -> Result<()> {
     let args: Vec<String> = args().collect();
@@ -18,6 +19,7 @@ fn main() -> Result<()> {
 
     match day {
         1 => day1::run(test)?,
+        2 => day2::run(test)?,
         _ => unreachable!(),
     };
 
