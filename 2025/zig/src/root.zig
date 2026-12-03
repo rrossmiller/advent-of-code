@@ -3,7 +3,7 @@ const one = @import("days/one.zig");
 const two = @import("days/two.zig");
 const three = @import("days/three.zig");
 const four = @import("days/four.zig");
-// const five = @import("days/five.zig");
+const five = @import("days/five.zig");
 // const six = @import("days/six.zig");
 // const seven = @import("days/seven.zig");
 // const eight = @import("days/eight.zig");
@@ -47,7 +47,8 @@ pub fn run(allocator: std.mem.Allocator, day: u8, test_data: bool) !void {
         1 => try one.run(input),
         2 => try two.run(allocator, input),
         3 => try three.run(input),
-        4 => try four.run(allocator,input),
+        4 => try four.run(allocator, input),
+        5 => try five.run(allocator, input),
         else => try one.run(input),
     }
 }
